@@ -1,0 +1,7 @@
+household_power_consumption.csv
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
